@@ -3,6 +3,14 @@
 All notable changes to **KTV Studio** are documented here.
 Versioning follows [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-05-01
+
+### 新增
+- 🚀 **一鍵安裝腳本** [install.ps1](./install.ps1)：自動安裝 Python / FFmpeg / Git、clone repo、pip install、建立桌面捷徑、安裝 Claude Code Skill
+- 📦 **Claude Code Skill** [skill/SKILL.md](./skill/SKILL.md)：可在 Claude Code 中用自然語言觸發安裝與使用
+- 🔁 安裝腳本支援 `-InstallDir / -NoShortcut / -NoSkill` 參數
+- 🎨 ICON 與 `scripts/make_shortcut.py` 一併放入 repo，安裝即附帶桌面圖示
+
 ## [1.0.0] - 2026-05-01
 
 ### 新增
